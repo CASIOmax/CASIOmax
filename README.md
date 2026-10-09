@@ -9,9 +9,8 @@ I'm a **Bachelor of Science in Information Technology** student at the **Nationa
 #### Programming Languages  
 My core focus is on:  
 
-🔷 HTML5  
-🔷 CSS3  
-🔷 JavaScript  
+🔷 HTML/CSS/JS  
+🔷 React JS  
 🔷 React Native  
 🔷 Python  
 
